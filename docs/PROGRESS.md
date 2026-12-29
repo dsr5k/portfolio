@@ -4,3 +4,4 @@
 - Implemented static Next.js portfolio, project case study, contact and about pages; see TODO for gaps.
 - Lint, type check, and production static build passed. Chromium checks at 360px found no horizontal overflow on the five pages; keyboard checks verified visible focus, skip-to-main, architecture jump focus, and reduced motion. The resume download remains unverified because the PDF is absent.
 - Expanded the lakehouse case study using `bench/RESULTS.md`, `DECISIONS.md`, `pipeline.py`, `publish.py`, and the project's `docs/incident.png`; added evidence-linked skills, social image and 404. Resume remains unavailable.
+- Added the Systems Observatory landing visual and project map on top of the multi-project branch; checked desktop and 360px layout, keyboard navigation, reduced motion, project routes, lint, type checking and static build.
