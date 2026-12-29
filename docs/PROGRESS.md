@@ -3,3 +3,4 @@
 - The connected `dsr5k/portfolio` repository was empty; initialized main and created a feature branch. Resume PDF absent.
 - Implemented static Next.js portfolio, project case study, contact and about pages; see TODO for gaps.
 - Lint, type check, and production static build passed. Chromium checks at 360px found no horizontal overflow on the five pages; keyboard checks verified visible focus, skip-to-main, architecture jump focus, and reduced motion. The resume download remains unverified because the PDF is absent.
+- Expanded the lakehouse case study using `bench/RESULTS.md`, `DECISIONS.md`, `pipeline.py`, `publish.py`, and the project's `docs/incident.png`; added evidence-linked skills, social image and 404. Resume remains unavailable.
