@@ -6,7 +6,6 @@ const labels: Record<string, string> = {
   'ai-invoice-automation': 'AI Invoice',
   ozio: 'Ozio',
   'memory-chip': 'Memory Chip',
-  'emergency-sos': 'Emergency SOS',
 };
 
 export function Observatory() {
@@ -17,7 +16,6 @@ export function Observatory() {
         <circle cx="280" cy="230" r="186"/><circle cx="280" cy="230" r="136"/><circle cx="280" cy="230" r="77"/>
         <path d="M280 44V416M94 230H466M148 98L412 362M412 98L148 362"/>
         <path className="orbit-trace" d="M280 44 A186 186 0 0 1 466 230"/>
-        <circle className="map-center" cx="280" cy="230" r="5"/>
       </svg>
       <div className="map-center-label" aria-hidden="true"><span>DSR</span><small>PROJECT INDEX</small></div>
       <nav className="observatory-nodes" aria-label="Explore projects">
