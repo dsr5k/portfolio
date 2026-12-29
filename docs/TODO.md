@@ -4,4 +4,3 @@
 - Configure the real deployment URL and add sitemap, robots, and canonical/Open Graph URL metadata.
 - Revisit benchmark documentation with its hardware and methodology before publishing performance figures.
 - AWS deployment is not verified.
-- Confirm the static build and mobile/keyboard behavior in a deployment environment if local checks cannot run.
