@@ -1,0 +1,3 @@
+import { site } from '@/content/site';
+export const metadata = { title: 'Contact' };
+export default function Contact(){return <div className="wrap page contact"><span className="eyebrow">CONTACT / 03</span><h1>Let’s start a<br/>conversation<span className="accent">.</span></h1><p className="lead">For opportunities, questions, or a conversation about engineering.</p><div className="contact-list"><a href={`mailto:${site.email}`}><span>EMAIL</span><strong>{site.email}</strong><b>↗</b></a><a href={site.linkedin}><span>LINKEDIN</span><strong>Connect on LinkedIn</strong><b>↗</b></a><a href={site.github}><span>GITHUB</span><strong>Explore the code</strong><b>↗</b></a></div></div>}
